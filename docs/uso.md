@@ -20,7 +20,9 @@ Todo portal corporativo parte de una plantilla HTML5 limpia que vincula su hoja 
         </nav>
     </header>
 
-    <main>
+    <main id='servicios'>
+        <section class='rejilla-tarjetas'>
+            <article class='tarjeta'>
 
 </body>
 </html>
