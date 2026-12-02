@@ -1,3 +1,5 @@
+# 4. Arquitectura y Requisitos del Proyecto
+
 Para desarrollar portales web corporativos con **HTML5 y CSS3** y mantener su documentación técnica centralizada mediante **MkDocs**, es necesario contar con un entorno de trabajo estandarizado que garantice la compatibilidad entre todos los miembros del equipo.
 
 ## Requisitos técnicos del entorno
