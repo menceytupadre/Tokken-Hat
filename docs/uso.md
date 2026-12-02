@@ -4,6 +4,7 @@
 
 Todo portal corporativo parte de una plantilla HTML5 limpia que vincula su hoja de estilos CSS:
 
+'''html
 <!DOCTYPE html>
 <html lang ='es'>
 <head>
@@ -23,6 +24,16 @@ Todo portal corporativo parte de una plantilla HTML5 limpia que vincula su hoja 
     <main id='servicios'>
         <section class='rejilla-tarjetas'>
             <article class='tarjeta'>
+                <h2>Infraestructura Cloud</h2>
+                <p>Despliegue de servidores seguros y escalables</p>
+            </article>
+        </section>
+    </main>
 
 </body>
 </html>
+'''
+
+## Sistema de diseño corporativo con CSS3
+
+Las empresas centralizan sus colores de marca mediante variables nativas (':root')
