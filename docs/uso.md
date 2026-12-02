@@ -23,6 +23,9 @@ Todo portal corporativo parte de una plantilla HTML5 limpia que vincula su hoja 
     <main id='servicios'>
         <section class='rejilla-tarjetas'>
             <article class='tarjeta'>
+                <h2>Infraestructura Cloud</h2>
+                <p>Despliegue de servidores seguros y escalables</p>
+    </main>
 
 </body>
 </html>
