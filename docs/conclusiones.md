@@ -9,8 +9,7 @@ El análisis realizado demuestra que la combinación de estándares web modernos
 * **Documentación ágil y colaborativa:** Gracias a MkDocs y GitHub, cualquier técnico del equipo puede redactor o actualizar procedimientos en Markdown sin depender de plantillas HTML rígidas, manteniendo un historial completo de cambios mediante *commits*.
 * **Despliegue sin coste de infraestructura:** Publicar la web estática a través de `mkdocs gh-deploy` y GitHub Pages elimina la necesidad de mantener servidores web dedicados para la documentación interna.
 
-!!! success "Resultado de la implantación"
-    El portal **WebCorp Docs** cumple con todos los objetivos técnicos planteados: estructura modular de 6 secciones, navegación superior con seguimiento de lectura lateral, buscador instantáneo en español, ejemplos prácticos reutilizables y una guía real de resolución de errores.
+El portal **WebCorp Docs** cumple con todos los objetivos técnicos planteados: estructura modular de 6 secciones, navegación superior con seguimiento de lectura lateral, buscador instantáneo en español, ejemplos prácticos reutilizables y una guía real de resolución de errores.
 
 ## Hoja de ruta y mejoras futuras
 
