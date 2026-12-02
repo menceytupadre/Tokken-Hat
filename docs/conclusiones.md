@@ -2,7 +2,7 @@
 
 ## Valoración global del proyecto
 
-El análisis realizado demuestra que la combinación de estándares web modernos (**HTML5 y CSS3**) junto con flujos de trabajo **Docs-as-Code** (**MkDocs + GitHub Pages**) aporta ventajas directas tanto al producto final de una empresa como a la organización interna de sus equipos técnicos:
+El análisis realizado demuestra que la combinación de estándares web modernos (**HTML5 y CSS3**) junto con flujos de trabajo **Docs-as-Code** (**MkDocs + GitHub Pages**) aporta ventajas directas tanto al producto final de una empresa como a la organización interna de su equipo técnico:
 
 * **Calidad y posicionamiento web:** Aplicar etiquetas semánticas HTML5 y sistemas de maquetación modernos como **CSS Grid** o **Flexbox** reduce el código innecesario, mejora la accesibilidad para todo tipo de usuarios y favorece el posicionamiento en buscadores (SEO).
 * **Mantenibilidad a largo plazo:** El uso de variables CSS (`:root`) y hojas de estilo modulares permite actualizar la identidad visual de toda una web corporativa modificando unas pocas líneas.
