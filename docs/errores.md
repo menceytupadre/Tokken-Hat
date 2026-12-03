@@ -11,9 +11,9 @@ Al instalar Python y ejecutar 'pip install mkdocs' los ejecutables se guardan de
 ![Instalando mkdocs en nuestro equipo](assets/img/instalacion%20mkdocs.png)
 
 ## Solución
-Invocar MkDocs directamente a través del ejecutable de Python usando el parámetro '-m':
+Invocar MkDocs directamente a través del ejecutable de Python usando el parámetro `-m`:
 
-'''powershell
+```powershell
 # Crear la estructura en la carpeta actual
 C:\Users\<nombre_usuario>\AppData\Local\Python\pythoncore-<versión_python>\python.exe -m mkdocs new .
 
@@ -21,12 +21,12 @@ C:\Users\<nombre_usuario>\AppData\Local\Python\pythoncore-<versión_python>\pyth
 
 # Levantar el servidor de pruebas local
 C:\Users\<nombre_usuario>\AppData\Local\Python\pythoncore-<versión_python>\python.exe -m mkdocs serve
-'''
+```
 
 
 ---
 
-## 2. Error al intentar navegar hacia un archivo '.exe' con 'cd'
+## 2. Error al intentar navegar hacia un archivo `.exe` con `cd`
 
 ### Causa
 Confundir la ruta del directorio de instalación de Python con el propio archivo ejecutable ('cd \python.exe'), lo que provoca un error 'PathNotFound' en PowerShell.
@@ -39,14 +39,15 @@ El comando 'cd' solo acepta **carpetas**, nunca archivos. Se debe navegar única
 ## 3. Bloqueo de commits en VS Code por identidad de Git
 
 ### Causa
-Al clonar el repositorio en un equipo nuevo, VS Code impide confirmar cambios si no se han configurado tanto el nombre de usuario ocmo el correo. Tampoco lo hará si se cometen errores tipográficos como escribir 'user.mail' en lugar de 'user.email'.
+Al clonar el repositorio en un equipo nuevo, VS Code impide confirmar cambios si no se han configurado tanto el nombre de usuario ocmo el correo. Tampoco lo hará si se cometen errores tipográficos como escribir `user.mail` en lugar de `user.email`.
 
 ### Solución
 Configurar ambos parámetros correctamente en la terminal integrada antes del primer *commit* (guardar cambios).
 
-'''powershell
+```powershell
 git config user.name "nombre de usuario"
 git config user.email "correo@electrónico.com"
+```
 
 ### Error al intentar crear un 'Branch' en VS Code
-Si el repositorio ya fue creado previamente en la web de GitHub, pulsar **Publish Branch** en VS Code devolverá 'GitHub repository already exists'. En este caso, debe vincularse desde la terminal con 'git remote add origin <url del repositorio>' y subir con 'git push -u origin main'.
+Si el repositorio ya fue creado previamente en la web de GitHub, pulsar **Publish Branch** en VS Code devolverá `GitHub repository already exists`. En este caso, debe vincularse desde la terminal con `git remote add origin <url del repositorio>` y subir con `git push -u origin main`.

@@ -1,9 +1,5 @@
 site_name: Tokken Hat
-nav:
-  - Home: index.html
-theme: readthedocs
-
-site_description: 
+site_description: Documentación técnica sobre el uso empresarial de HTML5 y CSS3
 site_author: Mencey Santana Garay y Junior Alejandro Osuna Antunez
 repo_url: https://github.com/menceytupadre/Tokken-Hat.git
 repo_name: menceytupadre/Tokken-Hat
@@ -13,8 +9,50 @@ theme:
   language: es
   palette:
     - scheme: default
-    primary: indigo
-    accent: blue
-    toggle:
+      primary: indigo
+      accent: blue
+      toggle:
       icon: material/brightness-7
       name: Cambiar a modo oscuro
+    - scheme: slate
+      primary: indigo
+      accent: light-blue
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - toc.integrate
+    - navigation.tracking
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search:
+      lang: es
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - tables
+  - attr_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Inicio: index.md
+  - 1. HTML y CSS en Empresas: introduccion.md
+  - 2. Arquitectura y Requisitos: requisitos.md
+  - 3. Implementación Práctica: uso.md
+  - 4. Errores Comunes en MkDocs y Git: errores.md
+  - 5. Conclusiones: conclusiones.md

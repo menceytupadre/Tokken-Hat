@@ -1,5 +1,5 @@
 <!--El simbolo # se usa para titulos, mientras mas # pongas mas pequeño se vuelve el texto-->
-# 4. Arquitectura y Requisitos del Proyecto
+# 2. Arquitectura y Requisitos del Proyecto
 
 Para desarrollar portales web corporativos con **HTML5 y CSS3** y mantener su documentación técnica centralizada mediante **MkDocs**, es necesario contar con un entorno de trabajo estandarizado que garantice la compatibilidad entre todos los miembros del equipo.
 
@@ -36,8 +36,6 @@ Tokken-Hat/
         └── entorno-vscode.png
 ```
 
-![Entorno de trabajo y estructura de archivos en Visual Studio Code](assets/entorno-vscode.png)
-
 ## Personalización de interfaz y navegación (`mkdocs.yml`)
 
 Para facilitar la lectura de guías técnicas extensas, hemos configurado el tema Material for MkDocs ([documentación oficial](https://squidfunk.github.io/mkdocs-material/)) con navegación en dos niveles y estilos CSS propios:
@@ -58,8 +56,6 @@ extra_css:
 ```
 
 ??? tip "Haz clic para ver cómo funciona el seguimiento de progreso y el CSS propio"
-* **Barra superior:** Agrupa las 6 páginas principales en pestañas horizontales siempre accesibles desde la cabecera.
-
-* **Seguimiento lateral izquierdo:** Muestra todos los subtítulos (`##` y `###`) de la página actual en el panel izquierdo y resalta automáticamente la sección por la que vas leyendo.
-
-* **Hoja `extra.css`:** Añade bordes laterales corporativos a los bloques de código y sombras suaves a las capturas de pantalla para mejorar el contraste visual.
+    * **Barra superior:** Agrupa las 6 páginas principales en pestañas horizontales siempre accesibles desde la cabecera.
+    * **Seguimiento lateral izquierdo:** Muestra todos los subtítulos (`##` y `###`) de la página actual en el panel izquierdo y resalta automáticamente la sección por la que vas leyendo.
+    * **Hoja `extra.css`:** Añade bordes laterales corporativos a los bloques de código y sombras suaves a las capturas de pantalla para mejorar el contraste visual.
